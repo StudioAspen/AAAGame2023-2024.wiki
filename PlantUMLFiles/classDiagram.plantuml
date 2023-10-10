@@ -1,0 +1,71 @@
+@startuml StartingClassDiagrams
+
+interface PlayerMovement {
+    float spd
+
+    move(Vector3 direction)
+
+
+    float jumpHeight
+    bool canJump
+    jump()
+
+    float dashDuration
+    float dashDistance
+    bool canDash
+    dash(Vector3 direction)
+}
+
+interface Camera {
+    Vector3 transform
+}
+interface Killable {
+    float maxHP
+    float hp
+
+    UnityEvent OnDie
+
+    takeDamage(float amount)
+    die()
+}
+class CombatMovement {
+    StartStab()
+    StabContact()
+
+    StartSlash()
+    SlashContact()
+}
+
+class Stabable {
+    Vector3 dashDir
+    float dashLength
+}
+
+class Slashable {
+    Vector3 dashDir
+    float dashLength
+}
+
+interface BloodThirst {
+    float bloodThirstThreshold
+    float maxBlood
+    float currentBlood
+    float maxBloodForBoost
+
+    float maxSpeedBoost
+    
+    UnityEvent OnBloodChange() // Sends signal update to the UI
+
+    GainBlood(float amount)
+}
+
+interface BloodGagueUI {
+
+}
+
+
+CombatMovement --> Stabable : depends on
+CombatMovement --> Slashable : depends on
+
+PlayerMovement --> Physics : depends on
+PlayerMovement --> Camera::transform : depends on
