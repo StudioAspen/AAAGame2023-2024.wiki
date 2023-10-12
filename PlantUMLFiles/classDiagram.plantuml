@@ -1,37 +1,11 @@
 @startuml StartingClassDiagrams
+!include BloodThirstComponents.plantuml
+!include CombatComponents.plantuml
+!include PlayerMovement.plantuml
 
-interface Killable {
-    float maxHP
-    float hp
+DamagingMovement --> Killable : uses
+SwordSlash --> Slashable : uses
+SwordStab --> Stabable : uses
 
-    UnityEvent OnDie
-
-    takeDamage(float amount)
-    die()
-}
-class Stabable {
-    Vector3 dashDir
-    float dashLength
-}
-
-class Slashable {
-    Vector3 dashDir
-    float dashLength
-}
-
-interface BloodThirst {
-    float bloodThirstThreshold
-    float maxBlood
-    float currentBlood
-    float maxBloodForBoost
-
-    float maxSpeedBoost
-    
-    UnityEvent OnBloodChange() // Sends signal update to the UI
-
-    GainBlood(float amount)
-}
-
-interface BloodGagueUI {
-
-}
+SwordSlash --> BloodThirst : uses
+SwordStab --> BloodThirst : uses

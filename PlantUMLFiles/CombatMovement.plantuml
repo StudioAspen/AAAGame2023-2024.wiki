@@ -1,0 +1,8 @@
+@startuml CombatMovement
+
+!include CombatComponents.plantuml
+!include MovementComponents.plantuml
+
+DamagingMovement -l-> Killable : uses
+SwordSlash --> Slashable : uses
+SwordStab --> Stabable : uses

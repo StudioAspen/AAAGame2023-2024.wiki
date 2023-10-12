@@ -1,49 +1,14 @@
 @startuml PlayerMovement
+!include MovementComponents.plantuml
 
 class PlayerInput
-
-interface Movement {
-    float spd
-
-    move(Vector3 direction)
-}
-
-interface DashJump {
-    public float jumpHeight
-
-    public float dashDuration
-    public float dashDistance
-
-    public void Jump()
-    public void Dash(Vector3 direction)
-
-    public void ResetJump()
-    public void ResetDash()
-}
-
-
-interface CombatMovement {
-    StartStab()
-    StabContact()
-
-    StartSlash()
-    SlashContact()
-}
-interface SwordSlash {
-    StartSlash()
-    SlashContact()
-}
 
 object Camera <<GameObject>> {
     Transform transform
 }
-object RidgidBody <<Component on player object>>
 
 PlayerInput --> Movement : uses
-PlayerInput --> DashJump : uses
-PlayerInput --> Camera : uses
-PlayerInput --> CombatMovement::transform : uses
-
-Movement --> RidgidBody : uses
-DashJump --> RidgidBody : uses
-CombatMovement --> RidgidBody : uses
+PlayerInput --> Dash : uses
+PlayerInput --> SwordStab : uses
+PlayerInput --> SwordSlash : uses
+PlayerInput --> Camera::transform : uses

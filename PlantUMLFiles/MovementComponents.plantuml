@@ -1,0 +1,51 @@
+@startuml MovementComponents
+
+frame _Movement {
+    interface Movement {
+        float spd
+        public float jumpHeight
+
+        public void Jump()
+        public void ResetJump()
+        public void Move(Vector3 direction)
+    }
+
+    interface Dash {
+        UnityEvent OnDashStart
+        UnityEvent OnDashEnd
+
+        public float dashDuration
+        public float dashDistance
+
+        public void Dash(Vector3 direction)
+
+        public void ResetDash()
+        public void InteruptDash()
+    }
+
+    frame DamagingMovement {
+        interface SwordStab {
+            UnityEvent OnStabStart
+            UnityEvent OnStabEnd
+
+            public void StartStab()
+            public void StabContact()
+
+            public void InteruptStab()
+        }
+        interface SwordSlash {
+            UnityEvent OnSlashStart
+            UnityEvent OnSlashEnd
+
+            public void StartSlash()
+            public void SlashContact()
+
+            public void InteruptSlash()
+        }   
+    }
+    note "all the movement is executed\n through RidgidBody" as n1
+}
+
+
+SwordSlash --> Movement : uses
+SwordStab --> Dash : uses

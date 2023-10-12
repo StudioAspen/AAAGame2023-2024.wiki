@@ -1,0 +1,21 @@
+@startuml CombatComponents
+
+interface Killable {
+    float maxHP
+    float hp
+
+    UnityEvent OnDie
+
+    TakeDamage(float amount)
+    Die()
+}
+
+interface Stabable {
+    Vector3 dashDir
+    float dashLength
+}
+
+interface Slashable {
+    Vector3 dashDir
+    float dashLength
+}
