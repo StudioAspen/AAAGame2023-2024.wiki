@@ -1,6 +1,8 @@
 # Welcome to the AAAGame2023-2024 wiki!
 # Intro
-This is the wiki for the game the Aspen Studio is developing for the year 2023-2024. We are developing a action platformer where the player needs to manage an uncontrollable sword. This will be a living document, I'll try my best to keep it updated, so if anything looks wrong lemme know.
+This is the wiki for the game the Aspen Studio is developing for the year 2023-2024. We are developing a action platformer where the player needs to manage an uncontrollable sword. 
+# Info about wiki
+This will be a living document, I'll try my best to keep it updated, so if anything looks wrong lemme know. Currently will PRIMARILY used this to document requirements, if other headings are confusing just ignore them.
 # Key (what headings mean)
 ## Requirements
 - these are WHAT we are doing
