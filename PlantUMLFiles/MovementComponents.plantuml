@@ -23,29 +23,30 @@ frame _Movement {
         public void InteruptDash()
     }
 
-    frame DamagingMovement {
-        interface SwordStab {
-            UnityEvent OnStabStart
-            UnityEvent OnStabEnd
+    interface SwordStab {
+        public float dashSpeed
 
-            public void StartStab()
-            public void StabContact()
+        UnityEvent OnStabStart
+        UnityEvent OnStabEnd
 
-            public void InteruptStab()
-        }
-        interface SwordSlash {
-            UnityEvent OnSlashStart
-            UnityEvent OnSlashEnd
+        public void StartStab()
+        public void StabContact()
 
-            public void StartSlash()
-            public void SlashContact()
-
-            public void InteruptSlash()
-        }   
+        public void InteruptStab()
     }
-    note "all the movement is executed\n through RidgidBody" as n1
+    interface SwordSlash {
+        public float slideSpeed
+
+        UnityEvent OnSlashStart
+        UnityEvent OnSlashEnd
+
+        public void StartSlash()
+        public void SlashContact()
+
+        public void InteruptSlash()
+    }   
+    ' interface DashStab
+    ' interface DashSlash
+    
+    ' note "all the movement is executed\n through RidgidBody" as n1
 }
-
-
-SwordSlash --> Movement : uses
-SwordStab --> Dash : uses

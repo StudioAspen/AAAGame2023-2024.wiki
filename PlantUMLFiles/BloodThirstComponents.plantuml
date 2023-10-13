@@ -7,7 +7,7 @@ interface BloodThirst {
     float currentBlood
     float maxBloodForBoost
 
-    float maxSpeedBoost
+    float maxBoost
     
     UnityEvent OnBloodChange() // Sends signal update to the UI
 

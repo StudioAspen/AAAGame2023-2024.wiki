@@ -1,11 +1,19 @@
 @startuml PlayerMovement
-!include MovementComponents.plantuml
 
+!include MovementComponents.plantuml
 class PlayerInput
 
 object Camera <<GameObject>> {
     Transform transform
 }
+
+object RidgidBody <<Component>>
+
+Movement --> RidgidBody : uses
+Dash --> RidgidBody : uses
+SwordStab --> RidgidBody : uses
+SwordSlash --> RidgidBody : uses
+
 
 PlayerInput --> Movement : uses
 PlayerInput --> Dash : uses

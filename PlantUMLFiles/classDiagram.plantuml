@@ -1,11 +1,4 @@
 @startuml StartingClassDiagrams
-!include BloodThirstComponents.plantuml
-!include CombatComponents.plantuml
+!include BloodThirstBoost.plantuml
+!include CombatMovement.plantuml
 !include PlayerMovement.plantuml
-
-DamagingMovement --> Killable : uses
-SwordSlash --> Slashable : uses
-SwordStab --> Stabable : uses
-
-SwordSlash --> BloodThirst : uses
-SwordStab --> BloodThirst : uses

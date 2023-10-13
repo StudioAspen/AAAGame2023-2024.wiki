@@ -1,0 +1,17 @@
+@startuml BloodThirstBoost
+
+!include BloodThirstComponents.plantuml
+!include MovementComponents.plantuml
+
+
+interface MovementModification {
+    public float boostAmount
+}
+
+BloodThirst --> MovementModification : uses
+
+
+Movement --> MovementModification : uses
+Dash --> MovementModification : uses
+SwordStab --> MovementModification : uses
+SwordSlash --> MovementModification : uses

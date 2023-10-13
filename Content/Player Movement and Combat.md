@@ -16,9 +16,11 @@
 - when hitting something stabable the player will dash through it
 - after the dash you gain a jump and dash if you used it previously
 - the orientation of the dash is based on the object
+- after successfully stabbing something you gain some blood for [[Demon Sword]] 
 ## Slash
 - player presses a button and the player character slash in the **direction they are facing**
 - when hitting something slashable the sword will slash across the object surface, dragging the player character along
 - once you reach the end of the surface you automatically jump
 - once you reach the end of the surface you also gain a jump and dash if you have used either one
 - the orientation of the dash is based on the object
+- after successfully slashing something you gain some blood for [[Demon Sword]] 
