@@ -14,4 +14,4 @@ BloodThirst --> MovementModification : uses
 Movement --> MovementModification : uses
 Dash --> MovementModification : uses
 SwordStab --> MovementModification : uses
-SwordSlash --> MovementModification : uses
+SwordSlash --> MovementModification : uses 

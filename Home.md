@@ -16,3 +16,4 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 - [[Demon Sword]]
 - [[Enemies]]
 - [[Player and Sword Animation]]
+- [[Player Movement and Combat Design]]
