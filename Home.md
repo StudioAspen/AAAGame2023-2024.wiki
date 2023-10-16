@@ -14,4 +14,4 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 # Design
 - this is **HOW I THINK** things can be organized between the systems
 - they are up for debate, if you think there are better names go ahead, if you think there is a better structure than you can 
-- [[Player Movement Software Design Interactions]]
+- [[Player-Movement-Software-Design-Interactions]]

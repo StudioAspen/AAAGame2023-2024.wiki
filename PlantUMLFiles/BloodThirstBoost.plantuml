@@ -1,7 +1,7 @@
 @startuml BloodThirstBoost
 
-!include BloodThirstComponents.plantuml
-!include MovementComponents.plantuml
+!include BloodThirstComp.plantuml
+!include MoveComp.plantuml
 
 
 interface MovementModification {
