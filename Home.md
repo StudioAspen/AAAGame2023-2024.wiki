@@ -10,7 +10,6 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 - [[Demon Sword]]
 - [[Enemies]]
 - [[Player and Sword Animation]]
-- [[Level Editor]]
 # Design
 - this is **HOW I THINK** things can be organized between the systems
 - they are up for debate, lemme know if there are any concerns

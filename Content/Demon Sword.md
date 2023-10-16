@@ -7,4 +7,4 @@
 - when the player character stands here they will gain blood until full, but not overfeed the sword
 
 # Design
-- I recommended a state machine because of the relatively simplier behavior of the sword to the enemy AI, since state machines are worst at scaling
+- I recommended a state machine because of the relatively simpler behavior of the sword to the enemy AI, since state machines are worst at scaling
