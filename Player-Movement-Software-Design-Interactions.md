@@ -4,7 +4,7 @@
 - Separating the player input and the actual movement mechanics to make the player controls easier to control
 - All the movement mechanics influence movement through the ridgidbody because I want to use the Unity Physics system until we need something better
 
-![image](https://github.com/StudioAspen/AAAGame2023-2024/assets/36254391/1d318fdc-dc57-4ae2-9f5d-8f87b747390e)
+![image](https://github.com/StudioAspen/AAAGame2023-2024/assets/36254391/938806f9-77b8-4e71-9a6b-63de22283f79)
 
 ## Classes
 - [[Movement]]
@@ -23,7 +23,7 @@
 	- Enemy = Killable, not Slashable
 	- Enemy you can 1 shot = Killable and Stabable?
 
-![image](https://github.com/StudioAspen/AAAGame2023-2024/assets/36254391/38085cb2-1031-412a-b056-5e27df9fc955)
+![image](https://github.com/StudioAspen/AAAGame2023-2024/assets/36254391/aa6e0b03-47c3-4675-93f3-28192ae7358a)
 
 ## Classes
 - [[Killable]]
@@ -33,7 +33,7 @@
 - The `BloodThirst` will apply any speed boost to the `MovementModification` 
 - I separated the the `MovementModification` into a different script (despite it just being a single variable) because it serves a different purpose than the `BloodThirst`
 
-![image](https://github.com/StudioAspen/AAAGame2023-2024/assets/36254391/eae32a58-6517-496e-816d-324a86f5d5dc)
+![image](https://github.com/StudioAspen/AAAGame2023-2024/assets/36254391/b72c57e0-7374-4d42-9aa7-b963c5b43e74)
 
 ## Classes
 - [[BloodThirst]]
