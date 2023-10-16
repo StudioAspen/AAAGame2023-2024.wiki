@@ -1,7 +1,7 @@
 @startuml CombatMovement
 
-!include CombatComponents.plantuml
-!include MovementComponents.plantuml
+!include CombatComp.plantuml
+!include MoveComop.plantuml
 
 SwordSlash --> Slashable : uses
 SwordStab --> Stabable : uses

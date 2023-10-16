@@ -1,0 +1,1 @@
+see [[SwordStab]] it has all the same reasoning but just replace stab with slash

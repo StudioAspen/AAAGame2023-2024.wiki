@@ -20,7 +20,7 @@ frame _Movement {
         public void Dash(Vector3 direction)
 
         public void ResetDash()
-        public void InteruptDash()
+        public void InteruptDash(bool canDash)
     }
 
     interface SwordStab {

@@ -1,6 +1,6 @@
 @startuml PlayerMovement
 
-!include MovementComponents.plantuml
+!include MoveComp.plantuml
 class PlayerInput
 
 object Camera <<GameObject>> {

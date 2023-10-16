@@ -17,5 +17,4 @@ interface Stabable {
 
 interface Slashable {
     Vector3 dashDir
-    float dashLength
 }
