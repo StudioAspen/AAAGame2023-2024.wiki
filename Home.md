@@ -7,6 +7,7 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 - these are WHAT we are doing
 - these are passed down by the design team and interpreted by me, if you want the raw sources just ask me
 - [[Player Movement and Combat]]
+- [[Camera Controls]]
 - [[Demon Sword]]
 - [[Enemies]]
 - [[Player and Sword Animation]]
