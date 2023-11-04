@@ -1,7 +1,7 @@
-# Requirements
+# Topics
 - [[Basic Player Movement]]
 - [[Stab]]
 - [[Slash]]
-- [[Downward Slash]]
+- [[Downward Stab]]
 - [[Dash + Slash]]
 - [[Dash + Stab]]

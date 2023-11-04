@@ -8,10 +8,10 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 - these are passed down by the design team and interpreted by me, if you want the raw sources just ask me
 - [[Player Movement and Combat]]
 - [[Camera Controls]]
-- [[Demon Sword and Blood Mechanics]]
+- [[Blood Mechanics]]
 - [[Enemies]]
-- [[Player and Sword Animation]]
 - [[Interactable Environment Features]]
+- [[Player and Sword Animation]]
 # Design
 - this is **HOW I THINK** things can be organized between the systems
 - they are up for debate, lemme know if there are any concerns

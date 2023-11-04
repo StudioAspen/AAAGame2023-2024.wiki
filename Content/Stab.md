@@ -3,7 +3,7 @@
 - when hitting something stabable the player will dash through it
 - after the dash you gain a jump and dash if you used it previously
 - the orientation of the dash is based on the object
-- after successfully stabbing something you gain some blood for [[Demon Sword and Blood Mechanics]] 
+- after successfully stabbing something you gain some blood for [[Blood Mechanics]] 
 
 # Animation
 ## Description

@@ -4,7 +4,7 @@
 - once you reach the end of the surface you automatically jump
 - once you reach the end of the surface you also gain a jump and dash if you have used either one
 - the orientation of the dash is based on the object
-- after successfully slashing something you gain some blood for [[Demon Sword and Blood Mechanics]] 
+- after successfully slashing something you gain some blood for [[Blood Mechanics]] 
 # Animation
 ## Description
 - player grabs the floating sword and slashing in front of them
