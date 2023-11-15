@@ -5,3 +5,4 @@
 - [[Downward Stab]]
 - [[Dash + Slash]]
 - [[Dash + Stab]]
+- [[Energy Blast]]
