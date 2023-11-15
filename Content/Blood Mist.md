@@ -8,7 +8,7 @@
 
 # Design Requirements
 - WARNING: Think about what would happen if this ability runs out while the player is inside of something
-	- I **suggest** pushing the player out to the nearest open space, but there can be a lot of edge cases like, down (clipping through the floor), up (up and out of the map), side (into another piece of unpassable terrain). So maybe develop an object where you can define an area where the "push out of terrain" functionality prefers
+	- I suggest pushing the player out to the nearest open space, but there can be a lot of edge cases like, down (clipping through the floor), up (up and out of the map), side (into another piece of unpassable terrain). So maybe develop an object where you can define an area where the "push out of terrain" functionality prefers
 - Expose these variables for designers
 
 | Name               | Description                                                                                       | Type    |
