@@ -7,7 +7,7 @@
 - Uses the hand not holding the sword to shoot the blast
 
 # Design Requirements
-- Create the `abstract class FocusBlastEffect`  class that includes a `public abstract void TriggerEffect()` function, so we can implement the function with custom effects for each script that inherits from the abstract class
+- Create an `abstract class FocusBlastEffect`  that includes a `public abstract void TriggerEffect()` function, so we can implement the function with custom effects for each script that inherits from that abstract class
 - Expose these variables for designers
 
 | Name               | Description                                                                                       | Type    |
