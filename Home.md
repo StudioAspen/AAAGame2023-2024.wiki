@@ -6,6 +6,7 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 - these are passed down by the design team and interpreted by me, if you want the raw sources just ask me
 ## Mechanics
 - [[Player Movement and Combat]]
+- [[Player Health]]
 - [[Camera Controls]]
 - [[Blood Mechanics]]
 - [[Enemies]]

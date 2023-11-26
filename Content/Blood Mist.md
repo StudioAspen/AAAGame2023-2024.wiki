@@ -4,7 +4,7 @@
 - While active in the air the player has a decreased falling speed
 - While active player character cannot take damage from enemies or hazards
 - Ability has a specified duration, after this duration it is put on a specified amount of time before it can be activated again (its on cooldown)
-- (THIS BULLET POINT NEEDS CLARIFICATION FROM DESIGN ***DEVELOP LAST***) When deactivating early it will go on cooldown based on the activated duration, ex: 30% usage will give you 30% of the cooldown timer
+- When deactivating early it will go on cooldown based on the activated duration, ex: 30% usage will give you 70% of the cooldown timer
 - Can be deactivate using [[Stab]], [[Slash]], [[Dash + Stab]], [[Dash + Slash]], [[Energy Blast]]
 
 # Design Requirements
