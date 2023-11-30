@@ -1,2 +1,4 @@
 - [[Basic Ground Enemy]]
 - [[Basic Flying Enemy]]
+- [[Charging Enemy]]
+- [[Blood Sausage Enemy]]

@@ -1,2 +1,2 @@
 - [[Level Editor]]
-- [[Developer Controls]]
+- [[Developer Console]]
