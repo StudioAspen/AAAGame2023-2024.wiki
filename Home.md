@@ -20,4 +20,4 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 # Design Requirements
 - this is **HOW I THINK** things can be organized between the systems
 - they are up for debate, lemme know if there are any concerns
-- [[Player-Movement-Software-Design-Interactions]] (outdated and will not be updated)
+- [[Player-Movement-Software-Design-Interactions]] (*outdated* and will not be updated, left here for archiving)
