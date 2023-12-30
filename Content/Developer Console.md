@@ -10,6 +10,7 @@
 - Restart the scene
 - Spawning prefabs given the name (used for enemies)
 - change scene given the name of the scene
+- displaying a list of all scenes you can change to, sorted alphabetically
 # Design Requirements
 - Make sure this is decoupled with our game, in other words, dev controls should be easily removable from our game without causing any issue when we build a release version
 - This **shouldn't create a dependency**, which means for designers and other programmers shouldn't have to do anything to get the developer console working in a scene (like put down a specific game object or write the scene name somewhere)
