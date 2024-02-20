@@ -5,7 +5,8 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 # For Designers
 ## Intro
 - [[Setting-up-Player,-UI,-Camera]]
-- [[Player Prefab]]
+- [[Checkpoints]]
+- [[Player Prefab]] (not updated)
 
 # Requirements
 - these are WHAT we are doing
