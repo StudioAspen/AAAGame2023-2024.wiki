@@ -4,7 +4,7 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 
 # For Designers
 ## Intro
-- [[Setting up Player, UI, Camera]]
+- [[Setting-up-Player,-UI,-Camera]]
 - [[Player Prefab]]
 
 # Requirements
