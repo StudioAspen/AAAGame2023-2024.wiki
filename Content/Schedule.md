@@ -1,0 +1,31 @@
+# Features
+- player abilities and movement
+	- player movement
+	- jumping
+	- stabbing
+	- slashing
+	- slash dashing
+	- stab dashing
+	- energy blast
+	- blood mist
+- enemies
+	- shooting guy
+	- flying guy
+	- charging guy
+- terrain features
+	- pork ribs
+	- regular platforms
+	- ground eyeballs
+	- dashing eyeballs
+	- sliding walls
+- UI menus
+	- start screen
+	- level select?
+	- credits
+	- pause menu
+- Other systems
+	- dialogue system
+	- interact button
+- tools
+	- dev controls
+		- 

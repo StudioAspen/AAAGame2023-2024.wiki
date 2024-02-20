@@ -1,0 +1,7 @@
+- The **"TemplateScene"** (found at Assets/Scenes/DesignersTestScenes/TemplateScene.unity) should have the basic showcase of all the mechanics and setup for the Player, UI, and Camera
+- You can directly copy and paste this scene if you want the player set up
+- But if you want to **preserve the rest of your scene** and you just need the player set up, you need to copy the `Player`, `Canvas`(or just the `PlayerUI` in the canvas), and the `Camera` objects from the object hierarchy in the **"TemplateScene"** and paste them into your scene
+![[Pasted image 20240219192130.png]]
+Screen shot of the "TemplateScene" with the objects you need to copy/paste highlighted in yellow
+
+(Let me know if there are problems or this is unclear)

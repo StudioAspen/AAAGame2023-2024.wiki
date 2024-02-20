@@ -1,3 +1,5 @@
+# Important note
+- this was initally intended to be implemented for the sake of learning without a clear idea of what the enemies would look like so it just has basic behavior and will not be worked on  
 # Requirements (underconstruction)
 -  Patrol (one of these)
 	- through a list of points
