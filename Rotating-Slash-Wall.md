@@ -1,3 +1,4 @@
+(Written By: Wiktor K.)
 # Summary
 - Works the same as a regular slash wall, except that only one side of the wall is slashable, and the player can shoot the wall on either side with an energy blast to make it rotate and reveal it’s opposite side
 

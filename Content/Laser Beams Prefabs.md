@@ -1,3 +1,4 @@
+(Written by: Mikyle M.)
 They can be found at ‘Assets/Prefabs/Environment/Hazards’
 - Horizontal Moving Laser Beam
 - Vertical Moving Laser Beam
