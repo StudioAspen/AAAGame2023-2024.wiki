@@ -8,6 +8,7 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 - [[Rotating-Slash-Wall]]
 - [[Checkpoints]]
 - [[Laser Beams Prefabs]]
+- [[Blood-Sausage-Enemy-Prefab]]
 - [[Player Prefab]] (not updated)
 
 # Requirements
