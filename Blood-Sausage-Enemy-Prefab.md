@@ -1,7 +1,7 @@
 (Written By: Kyle Y. Edited By: Nelson L.)
 Ranged/Sausage Demon Enemy
 
-The image below is everything that be be edited, aka the Enemy State Manager and the Sausage Slashable scripts. The only things that needs to be changed is the Spawnpoint variable, which is there is also a prefab of where you can drag onto the scene and the demon will walk to that position and idle there until there is a player in range. All number variables can be changed as you see fit.
+The image below is everything that be be edited, aka the Enemy State Manager and the Sausage Slashable scripts. The only things that needs to be changed is the Spawnpoint variable, which is there is also a prefab of where you can drag onto the scene and the demon will walk to that position and idle there until there is a player in range. If it is left with no reference the default spawnpoint will be the position of the enemy at the start of the scene. All number variables can be changed as you see fit.
 
 ![Image](https://media.discordapp.net/attachments/1028103006585114624/1211483043639074857/image.png?ex=65ee5c81&is=65dbe781&hm=0e7624736e2ffd831122ef223bd0a6b4b07fe3dcd2498c270b214a5cdb1c849b&=&format=webp&quality=lossless&width=313&height=350)
 
