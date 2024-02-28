@@ -9,7 +9,7 @@
 	- When the player inputs a dash the player is blue, Stab Dash and Slash Dash player is red
 	- Slashing is now different from stabbing (the sword is just angled a little when slashing)
 # Momentum Solution
-- My solution for adding momentum is by having the player speed factor into how fast they perform actions (like dashing or sliding) and keeping that speed at the end of an action. The action speed is **ADDED** to the players speed at the start of the action and is used for the action.
+- My solution for adding momentum is by having the player speed factor into how fast they perform actions (like dashing or sliding) and keeping that speed at the end of an action. The action speed is **ADDED** to the players speed at the start of the action and is used for the action. The intention here was that the player needs to perform actions interacting with the environment to build up speed and they cant do it on their own because dashing has a cooldown preventing the ability to build up speed alone.
 	- For the following action they have the player speed added based on the **alignment of the input direction vs player velocity** (ex: if you are moving north and dash north the velocity adds, but if you are dashing south player velocity is not factored)
 		- For Dash, Stab/Slash Dash, only the horizontal component of the player speed is used
 		- For Downward Stab, only the downward speed
