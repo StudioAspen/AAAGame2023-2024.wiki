@@ -4,6 +4,7 @@
 - Basically, everything the player is doing is an *Action* and they **can only do one action at a time**, the only exceptions are the ones that are continuous input (walking around) or instantaneous action (energy blast and jumping). Players can start actions with inputs and other actions can start their own action, and can be interrupted at any time in code. With this new system some things are now adjustable actions:
 	- DashThrough Action: after stabbing the stabable cube you will dash through it
 	- Slide Action: after slashing the slideable wall you will slide across it
+- For technical detail see: https://docs.google.com/presentation/d/1AGqvUJPCXnRYp5U5f8y2MKSMU32x4upnf44KOCaZUlE/edit#slide=id.g2bedee13cb3_0_13
 # Visuals Clarity for Testing
 - I added some color and small animation changes for just for testing
 	- When the player inputs a dash the player is blue, Stab Dash and Slash Dash player is red
