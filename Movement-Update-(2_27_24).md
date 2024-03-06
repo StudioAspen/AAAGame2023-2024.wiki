@@ -11,9 +11,6 @@
 	- Slashing is now different from stabbing (the sword is just angled a little when slashing)
 # Momentum Solution
 - My solution for adding momentum is by having the player speed factor into how fast they perform actions (like dashing or sliding) and keeping that speed at the end of an action. The action speed is **ADDED** to the players speed at the start of the action and is used for the action. The intention here was that the player needs to perform actions interacting with the environment to build up speed and they cant do it on their own because dashing has a cooldown preventing the ability to build up speed alone.
-	- For the following action they have the player speed added based on the **alignment of the input direction vs player velocity** (ex: if you are moving north and dash north the velocity adds, but if you are dashing south player velocity is not factored)
-		- For Downward Stab, only the downward speed
-	- The others just use raw speed because (my design intent) is having the environment change in direction while player inputs have the player focus on moving faster
 	- There is also a **initial speed factor** that multiplies the player velocity that's factored
 - There is also a bonus exit speed which will be added to the player velocity at the end of the action, **on top of the player speed and action speed combination**
 - Note, the Slide Action the exit speed is influenced by player input, adding speed horizontally in addition to the jump force. These speeds are adjustable in the editor.

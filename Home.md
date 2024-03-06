@@ -10,6 +10,7 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 - [[Laser Beams Prefabs]]
 - [[Blood-Sausage-Enemy-Prefab]]
 - [[Movement-Update-(2_27_24)]]
+- [[Moving Platforms]]
 
 # Requirements
 - these are WHAT we are doing
