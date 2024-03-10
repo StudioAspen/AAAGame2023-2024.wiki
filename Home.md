@@ -9,6 +9,7 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 - [[Checkpoints]]
 - [[Laser Beams Prefabs]]
 - [[Blood-Sausage-Enemy-Prefab]]
+- [[Bomb Enemy Prefab]]
 - [[Movement-Update-(2_27_24)]]
 - [[Moving Platforms]]
 
