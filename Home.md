@@ -13,6 +13,8 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 - [[Movement-Update-(2_27_24)]]
 - [[Moving Platforms]]
 - [[Pork-Rib-Platforms]]
+- [[Blood Orb SpawnPoint]]
+- [[EnemySpawnPointManager]]
 
 # Requirements
 - these are WHAT we are doing
