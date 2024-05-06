@@ -1,4 +1,4 @@
-(written by: Benicio L. )
+(written by: Benicio L. | Updated by: Nelson L.)
 # Requirements
 - Venus fly trap like platforms
 - After standing on the platform for a certain amount of time it will snap shut
