@@ -12,3 +12,4 @@
 
 ## Labels
 - You are not responsible for this but it adds some context to the task so see the labels tag for descriptions of them: https://github.com/StudioAspen/AAAGame2023-2024/labels
+- BUT, the most notable one is **prototype**, anything marked with this is a change that I don't know if we want to keep and needs to be tested if it has an intended result
