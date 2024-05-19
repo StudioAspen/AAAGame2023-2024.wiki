@@ -3,8 +3,10 @@
 This will be a living document, I'll try my best to keep it updated, so if anything looks wrong lemme know. Currently will PRIMARILY used this to document requirements, if other headings are confusing just ignore them. Additionally I will document **current features for the designers** to understand how our game currently works. 
 
 # For Designers
-## Intro
+## Guides
 - [[Setting up Player, UI, Camera]]
+- [[GithubProjectGuide]]
+## Descriptions
 - [[Rotating-Slash-Wall]]
 - [[Checkpoints]]
 - [[Laser Beams Prefabs]]
