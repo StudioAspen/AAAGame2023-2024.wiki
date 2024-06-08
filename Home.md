@@ -6,6 +6,7 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 ## Guides
 - [[Setting up Player, UI, Camera]]
 - [[GithubProjectGuide]]
+- [[Writing Documentation For Designers]]
 ## Descriptions
 - [[Rotating-Slash-Wall]]
 - [[Checkpoints]]
