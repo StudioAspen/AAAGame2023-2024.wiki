@@ -19,6 +19,7 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 - [[Blood Orb SpawnPoint]]
 - [[EnemySpawnPointManager]]
 - [[FlickEnviornment]]
+- [[Enemy Gate]]
 
 # Requirements
 - these are WHAT we are doing
