@@ -20,6 +20,7 @@ This will be a living document, I'll try my best to keep it updated, so if anyth
 - [[EnemySpawnPointManager]]
 - [[FlickEnviornment]]
 - [[Enemy Gate]]
+- [[PermanentSpeedBoost]]
 
 # Requirements
 - these are WHAT we are doing
